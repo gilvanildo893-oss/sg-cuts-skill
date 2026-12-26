@@ -1,0 +1,12 @@
+# Conferência SG14
+- Fonte oficial de 16/11/2026; trecho contínuo 22,34–57,59.
+- Transcrição local tiny da fonte e nova transcrição do master; começo e fim presentes, sem introdução indevida.
+- Pontas verificadas no envelope da fonte: início antes do ataque de “Não”; final após “Online”, em pausa.
+- Opus com atraso de 0,50 ms compensado em relação à referência AAC pelo script baixar.py.
+- Master H.264/AAC 1080×1920, 30 fps, 35,30 s, 17.279.015 bytes.
+- Render com CUDA na escala, NVENC p5 CQ18. Texto/composição na CPU. Whisper tiny na CPU.
+- Master e prévia decodificados integralmente com -xerror, sem falha.
+- Folha de contato inspecionada: participantes e cabeça inteiros, legendas legíveis, título e crédito dentro do quadro.
+- Original não foi reordenado e não contém spoilers da história de GTA 6.
+- Normalização loudnorm I=-14, TP=-1.5, LRA=9; AAC192k.
+- Nenhuma garantia de viralização; conferir resultado real após maturação.
